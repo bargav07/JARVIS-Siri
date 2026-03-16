@@ -157,27 +157,15 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 val text = b?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)?.firstOrNull() ?: return
                 setUser("\"$text\"")
             }
-            override fun onError(e: Int) {
+            
+              override fun onError(e: Int) {
                 stopPulse()
-                when (e) {
-                    SpeechRecognizer.ERROR_NO_MATCH,
-                    SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> {
-                        setStatus("STANDBY")
-                        setUser("Say something...")
-                        // Auto-restart listening after timeout
-                        if (!isThinking && !isSpeaking) {
-                            handler.postDelayed({ startListeningImmediately() }, 500)
-                        }
-                    }
-                    SpeechRecognizer.ERROR_NOT_ALLOWED -> {
-                        setStatus("MIC DENIED")
-                        setUser("Please allow microphone access")
-                    }
-                    else -> {
-                        if (!isThinking && !isSpeaking) {
-                            handler.postDelayed({ startListeningImmediately() }, 300)
-                        }
-                    }
+                if (e == SpeechRecognizer.ERROR_NO_MATCH || e == SpeechRecognizer.ERROR_SPEECH_TIMEOUT) {
+                    setStatus("STANDBY")
+                    setUser("Say something...")
+                }
+                if (!isThinking && !isSpeaking) {
+                    handler.postDelayed({ startListeningImmediately() }, 500)
                 }
             }
             override fun onBeginningOfSpeech() { setStatus("HEARING YOU") }
