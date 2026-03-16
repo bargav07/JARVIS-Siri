@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#020b14"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <!-- Clock top right -->
+    <TextView
+        android:id="@+id/tvClock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="00:00:00"
+        android:textColor="#1a4a6a"
+        android:textSize="11sp"
+        android:fontFamily="monospace"
+        android:gravity="end"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="J·A·R·V·I·S"
+        android:textColor="#00c8ff"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.3"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VOICE ASSISTANT"
+        android:textColor="#1a4a6a"
+        android:textSize="9sp"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.3"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- ORB - pulses with voice like Siri -->
+    <View
+        android:id="@+id/orbView"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:background="@drawable/orb"/>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STANDBY"
+        android:textColor="#00c8ff"
+        android:textSize="11sp"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.2"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="5dp"
+        android:background="@drawable/chip_bg"
+        android:layout_marginTop="16dp"/>
+
+    <!-- What user said -->
+    <TextView
+        android:id="@+id/tvUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Say \"Hey Jarvis\" to wake"
+        android:textColor="#4a7a9b"
+        android:textSize="13sp"
+        android:fontFamily="monospace"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginTop="18dp"
+        android:minHeight="20dp"/>
+
+    <!-- JARVIS reply -->
+    <TextView
+        android:id="@+id/tvReply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="How may I assist?"
+        android:textColor="#00c8ff"
+        android:textSize="17sp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="18dp"
+        android:minHeight="52dp"/>
+
+    <!-- Quick buttons grid -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="2">
+
+        <Button android:id="@+id/btnTime"     style="@style/Q" android:text="TIME"/>
+        <Button android:id="@+id/btnCamera"   style="@style/Q" android:text="CAMERA"/>
+        <Button android:id="@+id/btnMaps"     style="@style/Q" android:text="MAPS"/>
+        <Button android:id="@+id/btnMusic"    style="@style/Q" android:text="MUSIC"/>
+        <Button android:id="@+id/btnWeather"  style="@style/Q" android:text="WEATHER"/>
+        <Button android:id="@+id/btnYoutube"  style="@style/Q" android:text="YOUTUBE"/>
+        <Button android:id="@+id/btnWhatsapp" style="@style/Q" android:text="WHATSAPP"/>
+        <Button android:id="@+id/btnTorch"    style="@style/Q" android:text="TORCH"/>
+
+    </GridLayout>
+
+    <!-- Dismiss -->
+    <Button
+        android:id="@+id/btnStandby"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:text="DISMISS"
+        android:textColor="#4a7a9b"
+        android:textSize="10sp"
+        android:fontFamily="monospace"
+        android:background="@drawable/chip_bg"
+        android:layout_marginTop="14dp"/>
+
+</LinearLayout>
