@@ -8,7 +8,6 @@
     android:gravity="center_horizontal"
     android:padding="24dp">
 
-    <!-- Clock top right -->
     <TextView
         android:id="@+id/tvClock"
         android:layout_width="match_parent"
@@ -20,7 +19,6 @@
         android:gravity="end"
         android:layout_marginBottom="8dp"/>
 
-    <!-- Title -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -43,14 +41,12 @@
         android:layout_marginTop="2dp"
         android:layout_marginBottom="20dp"/>
 
-    <!-- ORB - pulses with voice like Siri -->
     <View
         android:id="@+id/orbView"
         android:layout_width="160dp"
         android:layout_height="160dp"
         android:background="@drawable/orb"/>
 
-    <!-- Status -->
     <TextView
         android:id="@+id/tvStatus"
         android:layout_width="wrap_content"
@@ -65,12 +61,11 @@
         android:background="@drawable/chip_bg"
         android:layout_marginTop="16dp"/>
 
-    <!-- What user said -->
     <TextView
         android:id="@+id/tvUser"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Say \"Hey Jarvis\" to wake"
+        android:text="Say Hey Jarvis to wake"
         android:textColor="#4a7a9b"
         android:textSize="13sp"
         android:fontFamily="monospace"
@@ -79,7 +74,6 @@
         android:layout_marginTop="18dp"
         android:minHeight="20dp"/>
 
-    <!-- JARVIS reply -->
     <TextView
         android:id="@+id/tvReply"
         android:layout_width="match_parent"
@@ -93,7 +87,6 @@
         android:layout_marginBottom="18dp"
         android:minHeight="52dp"/>
 
-    <!-- Quick buttons grid -->
     <GridLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -111,7 +104,6 @@
 
     </GridLayout>
 
-    <!-- Dismiss -->
     <Button
         android:id="@+id/btnStandby"
         android:layout_width="wrap_content"
